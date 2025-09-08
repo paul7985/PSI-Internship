@@ -50,11 +50,11 @@ Here are some key results from the project:
 
 ### PPRE Method
 **PPRE Diagram** – Principle of electron deviation using the PPRE technique:  
-![PPRE Diagram](figures/PPRE/PPRE_Diagram.pdf)  
+![PPRE Diagram](figures/PPRE/PPRE_Diagram.png)  
 
 ### Photon Flux
 **Flux for each theta U18 (edited)** – Photon flux of electron bunches as a function of the deviation angle:  
-![Flux vs Theta](figures/PPRE/Flux_for_each_theta_U18_edited.pdf)  
+![Flux vs Theta](figures/PPRE/Flux_for_each_theta_U18_edited.png)  
 
 ---
 ## Remarks
